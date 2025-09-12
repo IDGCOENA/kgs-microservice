@@ -88,7 +88,7 @@ def write_query(state: State,anthropic):
         )
     }}
 
-    Retrieve only triplets beginning with "http://unstructured.org/" or "http://structured.org/"
+    Retrieve only triplets beginning with "http://new_test_mission_faqhanahotspots.org" or "http://flight_database.org/"
     
     Use the following format:
     Question: {input} 
@@ -234,7 +234,7 @@ def extract_metadata(question: str, conn) -> List[Dict]:
         SELECT ?s ?p ?o
         WHERE {
             ?s ?p ?o.
-            FILTER(STRSTARTS(STR(?s), "http://structured.org/"))
+            FILTER(STRSTARTS(STR(?s), "http://flight_database.org/"))
         }
         """
         
