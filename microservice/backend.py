@@ -88,7 +88,7 @@ def write_query(state: State,anthropic):
         )
     }}
 
-    Retrieve only triplets beginning with "http://new_test_mission_faqhanahotspots.org" or "http://flight_database.org/"
+    Retrieve only triplets beginning with "http://new_test_mission_faqhanahotspots.org/" or "http://flight_database.org/"
     
     Use the following format:
     Question: {input} 
